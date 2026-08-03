@@ -42,8 +42,3 @@ This repository contains a two-part application with a Python backend and a Next
    ```bash
    npm run dev
    ```
-
-## Notes
-
-- There is no GitHub remote configured in this workspace yet.
-- If you want to push to GitHub, initialize the repository, add a remote, and push your branch.
